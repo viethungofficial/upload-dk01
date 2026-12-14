@@ -1,0 +1,2213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPLOAD DK01</title>
+  <!-- SVG Favicon đồng bộ thương hiệu UPLOAD DK01 -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236A57F2'/%3E%3Cstop offset='55%25' stop-color='%232F8FE0'/%3E%3Cstop offset='100%25' stop-color='%23119C72'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M20 42h24a8 8 0 0 0 1.4-15.8A12 12 0 0 0 22.3 23 9.5 9.5 0 0 0 20 42Z' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M32 38V27m-4.5 4.5L32 27l4.5 4.5' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* =====================================================================
+       DESIGN SYSTEM TOKENS (Hallmark 57-Criteria + Emil Kowalski Motion)
+       ===================================================================== */
+    :root {
+      color-scheme: light;
+      --ux-page: #F4F2EE;
+      --ux-surface: #FFFFFF;
+      --ux-surface-2: #F6F5F1;
+      --ux-surface-3: #EAE7E1;
+      --ux-ink: #16151B;
+      --ux-ink-2: #57535F;
+      --ux-ink-3: #8E8A97;
+      --ux-line: rgba(22, 21, 27, 0.085);
+      --ux-line-2: rgba(22, 21, 27, 0.16);
+      --ux-accent: #6A57F2;
+      --ux-accent-hover: #5845E0;
+      --ux-accent-2: #2F8FE0;
+      --ux-accent-soft: rgba(106, 87, 242, 0.11);
+      --ux-accent-glow: rgba(106, 87, 242, 0.24);
+      --ux-accent-ink: #FFFFFF;
+      --ux-mint: #119C72;
+      --ux-mint-soft: rgba(17, 156, 114, 0.12);
+      --ux-warn: #D6731E;
+      --ux-danger: #D93A55;
+      --ux-danger-soft: rgba(217, 58, 85, 0.11);
+      --ux-shadow: rgba(40, 30, 80, 0.09);
+      --ux-shadow-strong: rgba(40, 30, 80, 0.24);
+      --ux-grad: linear-gradient(125deg, #6A57F2 0%, #2F8FE0 55%, #119C72 100%);
+      --ux-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+      --ux-spring: cubic-bezier(0.34, 1.45, 0.64, 1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --ux-page: #08090E;
+        --ux-surface: #12131B;
+        --ux-surface-2: #191B26;
+        --ux-surface-3: #232533;
+        --ux-ink: #F4F0E8;
+        --ux-ink-2: rgba(244, 240, 232, 0.72);
+        --ux-ink-3: rgba(244, 240, 232, 0.44);
+        --ux-line: rgba(255, 255, 255, 0.08);
+        --ux-line-2: rgba(255, 255, 255, 0.15);
+        --ux-accent: #A594FF;
+        --ux-accent-hover: #927EFF;
+        --ux-accent-2: #7DB4FF;
+        --ux-accent-soft: rgba(165, 148, 255, 0.15);
+        --ux-accent-glow: rgba(165, 148, 255, 0.25);
+        --ux-accent-ink: #0B0C12;
+        --ux-mint: #6EE7B7;
+        --ux-mint-soft: rgba(110, 231, 183, 0.14);
+        --ux-warn: #FFB26B;
+        --ux-danger: #FF7D8C;
+        --ux-danger-soft: rgba(255, 125, 140, 0.14);
+        --ux-shadow: rgba(0, 0, 0, 0.45);
+        --ux-shadow-strong: rgba(0, 0, 0, 0.75);
+        --ux-grad: linear-gradient(125deg, #A594FF 0%, #7DB4FF 55%, #6EE7B7 100%);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --ux-page: #08090E;
+      --ux-surface: #12131B;
+      --ux-surface-2: #191B26;
+      --ux-surface-3: #232533;
+      --ux-ink: #F4F0E8;
+      --ux-ink-2: rgba(244, 240, 232, 0.72);
+      --ux-ink-3: rgba(244, 240, 232, 0.44);
+      --ux-line: rgba(255, 255, 255, 0.08);
+      --ux-line-2: rgba(255, 255, 255, 0.15);
+      --ux-accent: #A594FF;
+      --ux-accent-hover: #927EFF;
+      --ux-accent-2: #7DB4FF;
+      --ux-accent-soft: rgba(165, 148, 255, 0.15);
+      --ux-accent-glow: rgba(165, 148, 255, 0.25);
+      --ux-accent-ink: #0B0C12;
+      --ux-mint: #6EE7B7;
+      --ux-mint-soft: rgba(110, 231, 183, 0.14);
+      --ux-warn: #FFB26B;
+      --ux-danger: #FF7D8C;
+      --ux-danger-soft: rgba(255, 125, 140, 0.14);
+      --ux-shadow: rgba(0, 0, 0, 0.45);
+      --ux-shadow-strong: rgba(0, 0, 0, 0.75);
+      --ux-grad: linear-gradient(125deg, #A594FF 0%, #7DB4FF 55%, #6EE7B7 100%);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--ux-page);
+      background-image: radial-gradient(var(--ux-line) 1.25px, transparent 1.25px);
+      background-size: 22px 22px;
+      color: var(--ux-ink);
+      -webkit-font-smoothing: antialiased;
+      letter-spacing: -0.01em;
+      transition: background-color 0.25s var(--ux-ease), color 0.25s var(--ux-ease);
+    }
+
+    button, input, textarea, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    [hidden] { display: none !important; }
+    .mono { font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; font-variant-numeric: tabular-nums; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* =====================================================================
+       CUSTOM LOGO MARK (UPLOAD DK01)
+       ===================================================================== */
+    .dk-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      user-select: none;
+    }
+    .dk-logo-emblem {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--ux-grad);
+      display: grid;
+      place-items: center;
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -6px var(--ux-accent-glow);
+      flex: none;
+    }
+    .dk-logo-emblem svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .dk-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .dk-logo-name {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dk-logo-tag {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1.5px 6px;
+      border-radius: 6px;
+      background: var(--ux-accent-soft);
+      color: var(--ux-accent);
+    }
+
+    /* =====================================================================
+       SCREEN 1: AUTHENTICATION (Supports 'my' / '123456')
+       ===================================================================== */
+    .auth-shell {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+    .auth-card {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 26px;
+      background: var(--ux-surface);
+      padding: 32px 28px 28px;
+      box-shadow: 0 0 0 1px var(--ux-line), 0 28px 56px -30px var(--ux-shadow-strong);
+      transition: box-shadow 0.25s var(--ux-ease);
+    }
+    .auth-card:hover {
+      box-shadow: 0 0 0 1px var(--ux-line-2), 0 30px 60px -28px var(--ux-shadow-strong);
+    }
+    .auth-card.shake { animation: card-shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+    @keyframes card-shake {
+      15% { transform: translateX(-7px); }
+      30% { transform: translateX(6px); }
+      45% { transform: translateX(-4px); }
+      60% { transform: translateX(3px); }
+      75% { transform: translateX(-1px); }
+    }
+
+    .auth-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+    .auth-card h1 {
+      margin: 0 0 6px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+    .auth-sub {
+      margin: 0 0 22px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ux-ink-2);
+    }
+
+    .f-group { margin-bottom: 14px; }
+    .f-group label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ux-ink-2);
+    }
+    .caps-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ux-warn);
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .caps-tag.on { opacity: 1; }
+
+    .f-input-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--ux-surface-2);
+      box-shadow: inset 0 0 0 1px var(--ux-line-2);
+      transition: box-shadow 0.2s, background-color 0.2s;
+    }
+    .f-input-box:focus-within {
+      background: var(--ux-surface);
+      box-shadow: inset 0 0 0 1.5px var(--ux-accent), 0 0 0 3.5px var(--ux-accent-soft);
+    }
+    .f-input-box input {
+      flex: 1;
+      min-width: 0;
+      height: 100%;
+      border: 0;
+      padding: 0 14px;
+      background: none;
+      font-size: 14px;
+      font-weight: 500;
+      outline: none;
+    }
+    .eye-btn {
+      width: 40px;
+      height: 40px;
+      margin-right: 3px;
+      border: 0;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: none;
+      color: var(--ux-ink-3);
+      transition: color 0.15s;
+    }
+    .eye-btn:hover { color: var(--ux-ink); }
+    .eye-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+    .auth-err {
+      min-height: 18px;
+      margin: 4px 0 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ux-danger);
+    }
+
+    .morph-wrap { display: flex; justify-content: center; margin-top: 6px; }
+    .morph-btn {
+      position: relative;
+      width: 100%;
+      height: 46px;
+      border: 0;
+      border-radius: 13px;
+      background: var(--ux-accent);
+      color: var(--ux-accent-ink);
+      font-size: 14px;
+      font-weight: 700;
+      overflow: hidden;
+      transition: width 0.38s var(--ux-spring), border-radius 0.38s var(--ux-spring), background-color 0.25s;
+    }
+    .morph-btn:hover { background: var(--ux-accent-hover); }
+    .morph-btn span { transition: opacity 0.18s; }
+    .morph-btn i {
+      position: absolute; left: 50%; top: 50%;
+      width: 20px; height: 20px; margin: -10px 0 0 -10px;
+      border-radius: 50%; border: 2.5px solid currentColor; border-right-color: transparent;
+      opacity: 0; animation: spin 0.7s linear infinite;
+    }
+    .morph-btn svg {
+      position: absolute; left: 50%; top: 50%;
+      width: 22px; height: 22px; margin: -11px 0 0 -11px;
+      fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .morph-btn svg path { stroke-dasharray: 26; stroke-dashoffset: 26; transition: stroke-dashoffset 0.35s var(--ux-ease) 0.1s; }
+    .morph-btn.busy, .morph-btn.ok { width: 46px; border-radius: 23px; }
+    .morph-btn.busy span, .morph-btn.ok span { opacity: 0; }
+    .morph-btn.busy i { opacity: 1; }
+    .morph-btn.ok { background: var(--ux-mint); }
+    .morph-btn.ok svg path { stroke-dashoffset: 0; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .auth-footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--ux-line);
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ux-ink-2);
+    }
+    .auth-footer button {
+      border: 0; background: none; color: var(--ux-accent); font-weight: 700; padding: 0 4px;
+    }
+    .auth-footer button:hover { text-decoration: underline; }
+
+    /* =====================================================================
+       SCREEN 2: WIDE WORKSPACE SHELL (96% width / 1600px max)
+       ===================================================================== */
+    .app-shell {
+      width: 96%;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 16px 0 36px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 11px 20px;
+      margin-bottom: 18px;
+      border-radius: 18px;
+      background: var(--ux-surface);
+      box-shadow: 0 0 0 1px var(--ux-line), 0 10px 28px -18px var(--ux-shadow);
+    }
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--ux-mint-soft);
+      color: var(--ux-mint);
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .status-dot { width: 6.5px; height: 6.5px; border-radius: 50%; background: currentColor; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 8px; }
+    .icon-btn {
+      width: 38px; height: 38px; border-radius: 11px;
+      border: 1px solid var(--ux-line); background: var(--ux-surface-2);
+      display: grid; place-items: center; color: var(--ux-ink-2);
+      transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+    }
+    .icon-btn:hover { border-color: var(--ux-accent); color: var(--ux-accent); background: var(--ux-surface); }
+    .icon-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Account Popover */
+    .acc-wrap { position: relative; }
+    .acc-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 38px;
+      padding: 0 12px 0 5px;
+      border-radius: 999px;
+      border: 1px solid var(--ux-line);
+      background: var(--ux-surface-2);
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+    .acc-btn:hover { border-color: var(--ux-accent); background: var(--ux-surface); }
+    .acc-avatar {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--ux-grad); color: #fff;
+      font-weight: 800; font-size: 12px; display: grid; place-items: center;
+    }
+    .acc-email-short {
+      font-size: 13px; font-weight: 700; color: var(--ux-ink);
+      max-width: 140px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .acc-menu {
+      position: absolute; right: 0; top: 46px; width: 250px; padding: 6px;
+      border-radius: 16px; background: var(--ux-surface);
+      box-shadow: inset 0 0 0 1px var(--ux-line-2), 0 22px 44px -16px var(--ux-shadow-strong);
+      transform-origin: 90% -8px; transform: scale(0.92); opacity: 0; visibility: hidden; z-index: 60;
+      transition: transform 0.22s var(--ux-spring), opacity 0.16s, visibility 0s 0.22s;
+    }
+    .acc-wrap.is-open .acc-menu {
+      transform: scale(1); opacity: 1; visibility: visible;
+      transition: transform 0.25s var(--ux-spring), opacity 0.15s, visibility 0s;
+    }
+    .acc-hd { padding: 8px 10px; }
+    .acc-hd b { display: block; font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .acc-hd span { font-size: 11.5px; color: var(--ux-ink-3); }
+    .acc-hr { height: 1px; margin: 4px; background: var(--ux-line); }
+    .acc-item {
+      display: flex; align-items: center; gap: 9px; width: 100%; height: 36px; padding: 0 10px;
+      border: 0; border-radius: 10px; background: none; font-size: 13px; font-weight: 600; text-align: left;
+      transition: background-color 0.15s;
+    }
+    .acc-item:hover { background: var(--ux-surface-2); }
+    .acc-item svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .acc-item.danger { color: var(--ux-danger); }
+    .acc-item.danger:hover { background: var(--ux-danger-soft); }
+
+    /* Wide Bento Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .bento-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      border-radius: 22px;
+      background: var(--ux-surface);
+      padding: 22px;
+      box-shadow: 0 0 0 1px var(--ux-line), 0 12px 32px -20px var(--ux-shadow);
+      transition: box-shadow 0.25s var(--ux-ease);
+    }
+    .panel:hover {
+      box-shadow: 0 0 0 1px var(--ux-line-2), 0 14px 36px -18px var(--ux-shadow);
+    }
+
+    .panel-hd {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    .panel-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    .panel-title svg { width: 18px; height: 18px; color: var(--ux-accent); fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+    .tag-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--ux-accent-soft);
+      color: var(--ux-accent);
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .ctrl-group { margin-bottom: 13px; }
+    .ctrl-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ux-ink-2);
+    }
+    .ctrl-label .req { color: var(--ux-danger); }
+
+    /* MST Input + VietQR Lookup Button Row */
+    .mst-input-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .ctrl-input {
+      width: 100%;
+      height: 41px;
+      padding: 0 13px;
+      border-radius: 11px;
+      border: 1px solid var(--ux-line-2);
+      background: var(--ux-surface-2);
+      font-size: 13.5px;
+      font-weight: 500;
+      outline: none;
+      transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+    }
+    .ctrl-input:focus {
+      background: var(--ux-surface);
+      border-color: var(--ux-accent);
+      box-shadow: 0 0 0 3px var(--ux-accent-soft);
+    }
+
+    .lookup-btn {
+      flex: none;
+      width: 41px;
+      height: 41px;
+      padding: 0;
+      border-radius: 11px;
+      border: 1px solid var(--ux-line-2);
+      background: var(--ux-accent-soft);
+      color: var(--ux-accent);
+      display: grid;
+      place-items: center;
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.25s var(--ux-spring);
+    }
+    .lookup-btn:hover:not(:disabled) {
+      background: var(--ux-accent);
+      border-color: var(--ux-accent);
+      color: var(--ux-accent-ink);
+    }
+    .lookup-btn:active:not(:disabled) {
+      transform: scale(0.92);
+    }
+    .lookup-btn:disabled {
+      opacity: 0.65;
+      cursor: wait;
+    }
+    .lookup-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .lookup-btn.is-loading svg {
+      animation: spin 0.75s linear infinite;
+    }
+
+    /* =====================================================================
+       LUCIAN #432 UPLOAD DROPZONE (Ring Progress + Bouncing Document Drop)
+       ===================================================================== */
+    .u432 {
+      position: relative;
+      width: 100%;
+      margin-top: 14px;
+      display: grid;
+      place-items: center;
+    }
+    .u432-dz {
+      position: relative;
+      width: 100%;
+      height: 232px;
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      background: var(--ux-surface-2);
+      cursor: pointer;
+      transform: scale(var(--k, 1));
+      transition: background-color 0.25s var(--ux-ease), transform 0.5s cubic-bezier(0.3, 1.5, 0.5, 1);
+      overflow: hidden;
+    }
+    .u432-dz::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      border: 1.5px dashed var(--ux-line-2);
+      transition: border-color 0.25s var(--ux-ease);
+      pointer-events: none;
+    }
+    .u432-dz:hover::before { border-color: var(--ux-accent); }
+    .u432.is-drag .u432-dz { --k: 1.02; background: var(--ux-accent-soft); }
+    .u432.is-drag .u432-dz::before { border-style: solid; border-color: var(--ux-accent); }
+
+    .u432-idle, .u432-up {
+      grid-area: 1 / 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 16px;
+    }
+    .u432-idle {
+      transition: opacity 0.25s var(--ux-ease), transform 0.45s cubic-bezier(0.3, 1.5, 0.5, 1);
+    }
+    .u432.is-up .u432-idle {
+      opacity: 0;
+      transform: scale(0.85);
+      pointer-events: none;
+    }
+    .u432-ar {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 14px;
+      border-radius: 17px;
+      display: grid;
+      place-items: center;
+      background: var(--ux-surface);
+      box-shadow: 0 0 0 1px var(--ux-line), 0 10px 22px -12px var(--ux-shadow-strong);
+      color: var(--ux-accent);
+      animation: u432-bob 2.6s ease-in-out infinite;
+      transition: color 0.2s, transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
+    }
+    .u432-ar svg {
+      width: 24px; height: 24px; fill: none; stroke: currentColor;
+      stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round;
+    }
+    @keyframes u432-bob { 50% { transform: translateY(-4px); } }
+    .u432.is-drag .u432-ar { animation: none; transform: translateY(-6px) scale(1.08); }
+
+    .u432-idle b { font-size: 14.5px; font-weight: 700; letter-spacing: -0.015em; }
+    .u432-idle b + b { display: none; color: var(--ux-accent); }
+    .u432.is-drag .u432-idle b:first-of-type { display: none; }
+    .u432.is-drag .u432-idle b + b { display: block; }
+    .u432-idle small { margin-top: 6px; font-size: 12px; color: var(--ux-ink-3); }
+    .u432-br {
+      padding: 0; border: 0; background: none; font-weight: 700;
+      color: var(--ux-accent); text-decoration: underline; text-underline-offset: 3px;
+    }
+
+    .u432-up { opacity: 0; pointer-events: none; }
+    .u432.is-up .u432-up { opacity: 1; }
+    .u432.is-out .u432-up {
+      opacity: 0;
+      transform: translateY(10px) scale(0.94);
+      transition: opacity 0.3s var(--ux-ease), transform 0.35s var(--ux-ease);
+    }
+    .u432-st {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      display: grid;
+      place-items: center;
+    }
+    .u432-ring {
+      position: absolute; inset: 0; width: 112px; height: 112px; transform: rotate(-90deg);
+    }
+    .u432-ring circle { fill: none; stroke-width: 4; stroke-linecap: round; }
+    .u432-ring .tk { stroke: var(--ux-line-2); }
+    .u432-ring .pg {
+      stroke: var(--ux-accent);
+      stroke-dasharray: 289;
+      stroke-dashoffset: 289;
+      transition: stroke-dashoffset 0.25s linear, stroke 0.3s var(--ux-ease);
+    }
+    .u432.is-done .u432-ring .pg { stroke: var(--ux-mint); }
+    .u432.is-err .u432-ring .pg { stroke: var(--ux-danger); }
+
+    .u432-doc { width: 50px; height: 62px; overflow: visible; }
+    .u432.is-up .u432-doc { animation: u432-drop 0.72s cubic-bezier(0.3, 1.2, 0.5, 1) both; }
+    @keyframes u432-drop {
+      0% { transform: translateY(-130px) rotate(-14deg); opacity: 0; }
+      45% { transform: translateY(4px) rotate(2deg) scale(1.06, 0.9); opacity: 1; }
+      65% { transform: translateY(-3px) scale(0.98, 1.03); }
+      100% { transform: none; }
+    }
+    .u432-doc .pp { fill: var(--ux-surface); stroke: var(--ux-line-2); stroke-width: 1.4; }
+    .u432-doc .fd { fill: var(--ux-surface-3); }
+    .u432-doc .ln { fill: var(--ux-line-2); }
+    .u432-doc .tg { fill: var(--c, #D93A55); }
+    .u432-doc text { font: 800 8.5px/1 'Be Vietnam Pro', sans-serif; fill: #fff; letter-spacing: 0.02em; }
+
+    .u432-ok {
+      position: absolute; right: 16px; bottom: 14px;
+      width: 28px; height: 28px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--ux-mint); color: var(--ux-surface);
+      box-shadow: 0 0 0 3px var(--ux-surface), 0 6px 14px -6px var(--ux-mint);
+      opacity: 0; transform: scale(0.2);
+    }
+    .u432-ok svg {
+      width: 15px; height: 15px; fill: none; stroke: currentColor;
+      stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .u432.is-done .u432-ok {
+      opacity: 1; transform: none;
+      transition: opacity 0.15s, transform 0.55s cubic-bezier(0.3, 1.9, 0.5, 1);
+    }
+
+    .u432-nm {
+      margin: 12px 0 0;
+      font-size: 13px;
+      font-weight: 650;
+      font-variant-numeric: tabular-nums;
+      max-width: 280px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .u432-nm small { font-weight: 500; color: var(--ux-ink-3); }
+    .u432.is-err .u432-nm small { color: var(--ux-danger); }
+    .u432-file { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
+    /* =====================================================================
+       RIGHT PANEL: SEARCH, FIXED-HEIGHT TABLE & LUCIAN #470 DELETE + UNDO
+       ===================================================================== */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 260px;
+    }
+    .search-wrap svg {
+      position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+      width: 16px; height: 16px; fill: none; stroke: var(--ux-ink-3); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+      pointer-events: none;
+    }
+    .search-wrap input {
+      width: 100%; height: 41px; padding: 0 34px 0 38px; border-radius: 12px;
+      border: 1px solid var(--ux-line-2); background: var(--ux-surface-2); font-size: 13.5px; outline: none;
+      transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+    }
+    .search-wrap input:focus {
+      background: var(--ux-surface); border-color: var(--ux-accent); box-shadow: 0 0 0 3px var(--ux-accent-soft);
+    }
+    .clear-btn {
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+      width: 24px; height: 24px; border: 0; border-radius: 6px;
+      background: none; color: var(--ux-ink-3); display: grid; place-items: center; font-size: 12px;
+    }
+    .clear-btn:hover { color: var(--ux-ink); background: var(--ux-surface-3); }
+
+    .seg-tabs {
+      display: flex;
+      gap: 4px;
+      background: var(--ux-surface-2);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--ux-line);
+    }
+    .seg-btn {
+      height: 31px; padding: 0 14px; border: 0; border-radius: 8px;
+      background: none; font-size: 12.5px; font-weight: 600; color: var(--ux-ink-2);
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .seg-btn.active {
+      background: var(--ux-surface); color: var(--ux-accent);
+      box-shadow: 0 1px 3px var(--ux-shadow);
+    }
+
+    /* Fixed-height viewport */
+    .table-box {
+      height: 490px;
+      overflow-y: auto;
+      border-radius: 15px;
+      border: 1px solid var(--ux-line);
+      background: var(--ux-surface);
+    }
+    .table-box::-webkit-scrollbar { width: 6px; height: 6px; }
+    .table-box::-webkit-scrollbar-thumb { background: var(--ux-line-2); border-radius: 999px; }
+
+    table.mst-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 13px;
+    }
+    .mst-table th {
+      position: sticky; top: 0; z-index: 5;
+      padding: 11px 14px;
+      background: var(--ux-surface-2);
+      border-bottom: 1px solid var(--ux-line);
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ux-ink-3);
+    }
+    .mst-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--ux-line);
+      vertical-align: middle;
+    }
+    .mst-table tbody tr {
+      transition: background-color 0.15s, opacity 0.25s var(--ux-ease), transform 0.3s var(--ux-ease);
+    }
+    .mst-table tbody tr:hover { background: var(--ux-surface-2); }
+
+    /* Lucian #470 Row Exit & Spring Return Animations */
+    .mst-table tbody tr.u470-gone {
+      opacity: 0;
+      transform: translateX(-36px) scale(0.98);
+      pointer-events: none;
+    }
+    .mst-table tbody tr.u470-back {
+      animation: u470-restore 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes u470-restore {
+      from { opacity: 0; transform: translateX(-28px) scale(0.97); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .mst-tag {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 5px 9px; border-radius: 8px;
+      background: var(--ux-accent-soft); color: var(--ux-accent);
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12.5px; font-weight: 700; border: 0;
+      transition: background-color 0.15s, color 0.15s;
+    }
+    .mst-tag:hover { background: var(--ux-accent); color: var(--ux-accent-ink); }
+
+    .doc-cell { display: flex; align-items: center; gap: 11px; max-width: 560px; }
+    /* Lucian #470 Folded-corner Document Icon */
+    .u470-ic {
+      flex: none; position: relative; width: 32px; height: 38px;
+      border-radius: 7px 11px 7px 7px;
+      display: grid; place-items: end center; padding-bottom: 5px;
+      font-style: normal; font-size: 8.5px; font-weight: 800; letter-spacing: 0.03em;
+      color: #FFFFFF; background: var(--u470-c, #D93A55);
+    }
+    .u470-ic::before {
+      content: ""; position: absolute; right: 0; top: 0; width: 10px; height: 10px;
+      border-radius: 0 11px 0 4px; background: rgba(255, 255, 255, 0.35);
+    }
+
+    .doc-meta { min-width: 0; }
+    .doc-link {
+      display: block; font-weight: 650; color: var(--ux-ink); text-decoration: none;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .doc-link:hover { color: var(--ux-accent); text-decoration: underline; }
+    .doc-sub {
+      display: block; font-size: 11.5px; color: var(--ux-ink-3); margin-top: 2px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+
+    .row-actions { display: flex; align-items: center; justify-content: flex-end; gap: 6px; }
+    .act-btn {
+      height: 32px; padding: 0 11px; border-radius: 9px;
+      border: 1px solid var(--ux-line-2); background: var(--ux-surface);
+      font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px;
+      color: var(--ux-ink); transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+    }
+    .act-btn:hover { border-color: var(--ux-accent); color: var(--ux-accent); }
+    .act-btn.copy-primary {
+      background: var(--ux-mint-soft); border-color: transparent; color: var(--ux-mint);
+    }
+    .act-btn.copy-primary:hover {
+      background: var(--ux-mint); color: #FFFFFF;
+    }
+    .act-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* Lucian #470 Trash Can Button with Animated Lid */
+    .u470-del {
+      flex: none; width: 32px; height: 32px; padding: 0;
+      border: 1px solid var(--ux-line-2); border-radius: 9px;
+      display: grid; place-items: center; background: var(--ux-surface); color: var(--ux-ink-2);
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.3s var(--ux-spring);
+    }
+    .u470-del:hover {
+      background: var(--ux-danger-soft);
+      border-color: transparent;
+      color: var(--ux-danger);
+    }
+    .u470-del:active { transform: scale(0.9); }
+    .u470-del svg {
+      width: 16px; height: 16px; fill: none; stroke: currentColor;
+      stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; overflow: visible;
+    }
+    .u470-del .lid {
+      transform-origin: 16px 6px;
+      transition: transform 0.35s cubic-bezier(0.34, 1.8, 0.5, 1);
+    }
+    .u470-del:hover .lid { transform: translateY(-1.5px) rotate(14deg); }
+
+    .empty-box {
+      height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 24px; color: var(--ux-ink-3);
+    }
+    .empty-box p { margin: 10px 0 0; font-size: 13.5px; max-width: 340px; line-height: 1.5; }
+
+    .table-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-top: 12px; font-size: 12.5px; color: var(--ux-ink-3);
+    }
+    .pager { display: flex; gap: 6px; }
+
+    /* =====================================================================
+       LUCIAN #470 FLOATING UNDO PILL WITH 5-SECOND COUNTDOWN RING
+       ===================================================================== */
+    .u470-undo {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 250;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      height: 44px;
+      padding: 0 18px 0 11px;
+      border: 0;
+      border-radius: 22px;
+      background: var(--ux-ink);
+      color: var(--ux-surface);
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      box-shadow: 0 16px 34px -10px var(--ux-shadow-strong), 0 2px 8px -2px var(--ux-shadow);
+      transform: translate(-50%, 24px) scale(0.88);
+      opacity: 0;
+      visibility: hidden;
+      transition: transform 0.4s var(--ux-ease), opacity 0.22s var(--ux-ease), visibility 0s 0.4s;
+    }
+    .u470-undo.is-on {
+      transform: translate(-50%, 0) scale(var(--u470-k, 1));
+      opacity: 1;
+      visibility: visible;
+      transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s var(--ux-ease), visibility 0s;
+    }
+    .u470-undo.is-on:hover { --u470-k: 1.03; }
+    .u470-undo.is-on:active { --u470-k: 0.95; transition-duration: 0.1s; }
+    .u470-rg {
+      position: relative; width: 24px; height: 24px; display: grid; place-items: center;
+    }
+    .u470-rg svg {
+      position: absolute; inset: 0; width: 24px; height: 24px; transform: rotate(-90deg);
+    }
+    .u470-rg circle { fill: none; stroke-width: 2.4; }
+    .u470-rg .bg { stroke: currentColor; opacity: 0.22; }
+    .u470-rg .fg { stroke: currentColor; stroke-linecap: round; }
+    .u470-rg b { font-size: 10.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .u470-ar {
+      width: 15px; height: 15px; fill: none; stroke: currentColor;
+      stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+      transition: transform 0.45s var(--ux-spring);
+    }
+    .u470-undo:hover .u470-ar { transform: rotate(-38deg); }
+
+    /* =====================================================================
+       MODAL & BOTTOM-RIGHT TOAST
+       ===================================================================== */
+    .modal-bg {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(8, 9, 14, 0.55); backdrop-filter: blur(4px);
+      display: grid; place-items: center; padding: 16px;
+    }
+    .modal-card {
+      width: 100%; max-width: 440px; border-radius: 22px;
+      background: var(--ux-surface); padding: 22px;
+      box-shadow: 0 0 0 1px var(--ux-line-2), 0 24px 48px -16px var(--ux-shadow-strong);
+      animation: modal-in 0.24s var(--ux-ease);
+    }
+    @keyframes modal-in { from { opacity: 0; transform: translateY(-8px) scale(0.98); } }
+    .modal-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+    .modal-top h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+    .btn-save {
+      height: 38px; padding: 0 16px; border: 0; border-radius: 10px;
+      background: var(--ux-accent); color: var(--ux-accent-ink); font-size: 13px; font-weight: 700;
+    }
+    .btn-save:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-cancel {
+      height: 38px; padding: 0 14px; border: 1px solid var(--ux-line-2); border-radius: 10px;
+      background: none; font-size: 13px; font-weight: 600;
+    }
+
+    .toast-area {
+      position: fixed; right: 18px; bottom: 18px; z-index: 200;
+      display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+    }
+    .toast-item {
+      pointer-events: auto; display: flex; align-items: center; gap: 9px;
+      min-width: 260px; max-width: 380px; padding: 11px 14px; border-radius: 13px;
+      background: var(--ux-surface); color: var(--ux-ink); font-size: 12.5px; font-weight: 600;
+      box-shadow: 0 0 0 1px var(--ux-line-2), 0 14px 30px -10px var(--ux-shadow-strong);
+      animation: toast-pop 0.28s var(--ux-spring);
+    }
+    .toast-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; background: var(--ux-mint); }
+    .toast-item.err .toast-dot { background: var(--ux-danger); }
+    @keyframes toast-pop { from { opacity: 0; transform: translateY(10px) scale(0.96); } }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================================
+       SCREEN 1: AUTHENTICATION
+       ===================================================================== -->
+  <div id="authView" class="auth-shell">
+    <div class="auth-card" id="authCard">
+      <div class="auth-top">
+        <div class="dk-logo">
+          <div class="dk-logo-emblem">
+            <svg viewBox="0 0 24 24"><path d="M7 18h10a4.5 4.5 0 0 0 .8-8.9A6.5 6.5 0 0 0 5.4 7.5 5 5 0 0 0 7 18Z"/><path d="M12 15V9m-2.5 2.5L12 9l2.5 2.5"/></svg>
+          </div>
+          <div class="dk-logo-text">
+            <span class="dk-logo-name">UPLOAD <span class="dk-logo-tag">DK01</span></span>
+          </div>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggleAuth" title="Đổi giao diện Sáng / Tối">
+          <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+
+      <h1 id="authTitle">Đăng nhập hệ thống</h1>
+      <p class="auth-sub" id="authSubtitle">Kho lưu trữ PDF/Word </p>
+
+      <form id="authForm" novalidate>
+        <div class="f-group">
+          <label for="authEmail">Tên đăng nhập hoặc Email</label>
+          <div class="f-input-box">
+            <input id="authEmail" type="text" placeholder="VD: my" autocomplete="username" required />
+          </div>
+        </div>
+
+        <div class="f-group">
+          <label for="authPass">
+            <span>Mật khẩu</span>
+            <span class="caps-tag" id="capsIndicator">Caps Lock đang bật</span>
+          </label>
+          <div class="f-input-box">
+            <input id="authPass" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password" required />
+            <button type="button" class="eye-btn" id="toggleEye" aria-label="Hiện/Ẩn mật khẩu">
+              <svg viewBox="0 0 24 24">
+                <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="auth-err" id="authError"></div>
+
+        <div class="morph-wrap">
+          <button type="submit" class="morph-btn" id="authSubmitBtn">
+            <span id="authBtnLabel">Đăng nhập</span>
+            <i aria-hidden="true"></i>
+            <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M6 13.5l4.5 4.5L20 8.5"/></svg>
+          </button>
+        </div>
+      </form>
+
+      <div class="auth-footer">
+        <span id="authSwitchText">Chưa có tài khoản lưu trữ?</span>
+        <button type="button" id="authSwitchBtn">Đăng ký ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SCREEN 2: WORKSPACE
+       ===================================================================== -->
+  <div id="appView" class="app-shell" hidden>
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="dk-logo">
+          <div class="dk-logo-emblem">
+            <svg viewBox="0 0 24 24"><path d="M7 18h10a4.5 4.5 0 0 0 .8-8.9A6.5 6.5 0 0 0 5.4 7.5 5 5 0 0 0 7 18Z"/><path d="M12 15V9m-2.5 2.5L12 9l2.5 2.5"/></svg>
+          </div>
+          <div class="dk-logo-text">
+            <span class="dk-logo-name">UPLOAD <span class="dk-logo-tag">DK01</span></span>
+            <span style="font-size:12px;color:var(--ux-ink-2);margin-top:1px;">Lưu trữ hồ sơ PDF/Word</span>
+          </div>
+        </div>
+        <!-- <span class="status-pill"><span class="status-dot"></span>Drive Sync</span> -->
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="themeToggleApp" title="Đổi giao diện Sáng / Tối">
+          <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <div class="acc-wrap" id="accountMenuWrap">
+          <button type="button" class="acc-btn" id="accountAvatarBtn" aria-expanded="false">
+            <span class="acc-avatar" id="avatarInitials">M</span>
+            <span class="acc-email-short" id="shortEmailLabel">my</span>
+          </button>
+
+          <div class="acc-menu" role="menu">
+            <div class="acc-hd">
+              <b id="userDisplayEmail">my</b>
+              <span>Đồng bộ Firestore + Google Drive</span>
+            </div>
+            <div class="acc-hr"></div>
+            <button type="button" class="acc-item" id="exportCsvBtn">
+              <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span>Xuất danh sách MST (CSV)</span>
+            </button>
+            <button type="button" class="acc-item danger" id="logoutBtn">
+              <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+              <span>Đăng xuất</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="bento-grid">
+      <!-- Left Bento: MST Lookup + Lucian #432 Upload -->
+      <section class="panel">
+        <div class="panel-hd">
+          <h2 class="panel-title">
+            <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span>Tải lên hồ sơ mới</span>
+          </h2>
+          <span class="tag-pill">PDF / DOCX</span>
+        </div>
+
+        <div class="ctrl-group">
+          <label class="ctrl-label" for="inputMst">
+            <span>Mã số thuế (MST) <span class="req">*</span></span>
+            <span style="font-size:11px;color:var(--ux-ink-3)">Bấm kính lúp để tra tên Cty</span>
+          </label>
+          <div class="mst-input-row">
+            <input id="inputMst" class="ctrl-input mono" type="text" placeholder="nhập MST" maxlength="16" />
+            <button type="button" class="lookup-btn" id="lookupMstBtn" title="Tra cứu tên công ty qua VietQR API" aria-label="Tra cứu tên công ty">
+              <svg id="lookupIcon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.35-4.35"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="ctrl-group">
+          <label class="ctrl-label" for="inputNote">
+            <span>Tên công ty</span>
+          </label>
+          <input id="inputNote" class="ctrl-input" type="text" placeholder="Tự động điền khi tra cứu MST hoặc nhập tay..." />
+        </div>
+
+        <!-- Lucian #432 Dropzone -->
+        <div class="u432" id="u432Root">
+          <div class="u432-dz" id="dropZoneBtn" tabindex="0" role="button" aria-label="Tải tệp lên">
+            <div class="u432-idle">
+              <span class="u432-ar" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 16V5M7 9.5 12 4.5l5 5"/><path d="M5 15v2.5A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5V15"/></svg>
+              </span>
+              <b>Kéo thả tệp vào đây</b>
+              <b aria-hidden="true">Thả tay để tải lên ngay</b>
+              <small>hoặc <button type="button" class="u432-br" tabindex="-1">chọn tệp từ máy</button> · tối đa 25 MB</small>
+            </div>
+
+            <div class="u432-up" aria-hidden="true">
+              <div class="u432-st">
+                <svg class="u432-ring" viewBox="0 0 100 100">
+                  <circle class="tk" cx="50" cy="50" r="46"/>
+                  <circle class="pg" id="u432RingPg" cx="50" cy="50" r="46"/>
+                </svg>
+                <svg class="u432-doc" viewBox="0 0 50 62">
+                  <path class="pp" d="M6 1h26l15 15v39a6 6 0 0 1-6 6H6a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6z"/>
+                  <path class="fd" d="M32 1v10a5 5 0 0 0 5 5h10z"/>
+                  <rect class="ln" x="9" y="22" width="24" height="3" rx="1.5"/>
+                  <rect class="ln" x="9" y="29" width="30" height="3" rx="1.5"/>
+                  <rect class="tg" id="u432DocTag" x="-4" y="40" width="28" height="14" rx="3.5"/>
+                  <text id="u432DocText" x="10" y="50" text-anchor="middle">PDF</text>
+                </svg>
+                <span class="u432-ok">
+                  <svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                </span>
+              </div>
+              <p class="u432-nm" id="u432FileName"></p>
+            </div>
+
+            <input class="u432-file" id="filePicker" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" tabindex="-1" aria-hidden="true">
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Bento: Search & Fixed-Height Table with Lucian #470 Delete -->
+      <section class="panel">
+        <div class="panel-hd">
+          <h2 class="panel-title">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span>Danh sách hồ sơ theo MST</span>
+          </h2>
+          <span class="tag-pill" id="totalDocsBadge">0 hồ sơ</span>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="searchInput" placeholder="Gõ MST, tên công ty hoặc tên file để lọc..." />
+            <button type="button" class="clear-btn" id="clearSearchBtn" hidden title="Xóa từ khóa">✕</button>
+          </div>
+
+          <div class="seg-tabs" id="typeFilters">
+            <button type="button" class="seg-btn active" data-type="ALL">Tất cả</button>
+            <button type="button" class="seg-btn" data-type="PDF">PDF</button>
+            <button type="button" class="seg-btn" data-type="WORD">Word</button>
+          </div>
+        </div>
+
+        <div class="table-box">
+          <table class="mst-table" id="docTable">
+            <thead>
+              <tr>
+                <th style="width: 150px;">Mã số thuế</th>
+                <th>Tài liệu & Tên công ty</th>
+                <th style="width: 110px;">Ngày tải</th>
+                <th style="width: 220px; text-align: right;">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="docTableBody"></tbody>
+          </table>
+          <div id="emptyState" class="empty-box" hidden>
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <p id="emptyStateText">Chưa có hồ sơ nào. Hãy nhập MST và kéo thả file ở khung bên trái.</p>
+          </div>
+        </div>
+
+        <div class="table-footer">
+          <span id="pageInfo">Hiển thị 0 kết quả</span>
+          <div class="pager">
+            <button type="button" class="act-btn" id="prevPageBtn" disabled>← Trước</button>
+            <button type="button" class="act-btn" id="nextPageBtn" disabled>Sau →</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       LUCIAN #470 FLOATING UNDO PILL (5-SECOND COUNTDOWN)
+       ===================================================================== -->
+  <button type="button" class="u470-undo" id="u470UndoBtn" tabindex="-1" aria-hidden="true">
+    <span class="u470-rg" aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <circle class="bg" cx="12" cy="12" r="10"/>
+        <circle class="fg" id="u470UndoRing" cx="12" cy="12" r="10"/>
+      </svg>
+      <b id="u470UndoNum">5</b>
+    </span>
+    <span id="u470UndoLabel">Hoàn tác xóa</span>
+    <svg class="u470-ar" viewBox="0 0 16 16" aria-hidden="true">
+      <path d="M4.5 3.5 2 6l2.5 2.5"/>
+      <path d="M2.5 6h7a4 4 0 0 1 0 8H7"/>
+    </svg>
+  </button>
+
+  <!-- =====================================================================
+       MODAL: EDIT METADATA OR REPLACE FILE
+       ===================================================================== -->
+  <div id="editModal" class="modal-bg" hidden>
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3>Chỉnh sửa / Thay thế tệp</h3>
+        <button type="button" class="icon-btn" id="closeEditModalBtn" style="width:30px;height:30px;">✕</button>
+      </div>
+
+      <input type="hidden" id="editDocId" />
+
+      <div class="ctrl-group">
+        <label class="ctrl-label" for="editMst">Mã số thuế (MST) <span class="req">*</span></label>
+        <div class="mst-input-row">
+          <input id="editMst" class="ctrl-input mono" type="text" maxlength="16" />
+          <button type="button" class="lookup-btn" id="editLookupMstBtn" title="Tra cứu tên công ty qua VietQR API" aria-label="Tra cứu tên công ty">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.35-4.35"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="ctrl-group">
+        <label class="ctrl-label" for="editNote">Tên công ty / Ghi chú</label>
+        <input id="editNote" class="ctrl-input" type="text" />
+      </div>
+
+      <div class="ctrl-group">
+        <label class="ctrl-label" for="editReplaceFile">Thay thế bằng tệp mới (bỏ trống nếu giữ tệp cũ)</label>
+        <input id="editReplaceFile" class="ctrl-input" type="file" accept=".pdf,.doc,.docx" style="padding-top:6px;" />
+        <small id="currentFileLabel" style="display:block;margin-top:5px;font-size:11px;color:var(--ux-ink-3);"></small>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel" id="cancelEditBtn">Hủy</button>
+        <button type="button" class="btn-save" id="saveEditBtn">Lưu thay đổi</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-area" id="toastStack"></div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+    import {
+      getAuth,
+      onAuthStateChanged,
+      signInWithEmailAndPassword,
+      createUserWithEmailAndPassword,
+      signOut
+    } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      updateDoc,
+      deleteDoc,
+      doc,
+      query,
+      where,
+      onSnapshot,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+
+    // =====================================================================
+    // LINK WEB APP GOOGLE APPS SCRIPT CỦA BẠN:
+    // =====================================================================
+    const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbznOAKMiZq7xX2JVt2KO2h2BtrT1u3EVPxdwYvomwN3qjINyGz_keiac7_D4DaQJTBEyQ/exec";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyBEwp96YHZHzIC2Dd7wEd5AReycdM03Aak",
+      authDomain: "upload-dk01.firebaseapp.com",
+      projectId: "upload-dk01",
+      storageBucket: "upload-dk01.firebasestorage.app",
+      messagingSenderId: "54256724788",
+      appId: "1:54256724788:web:8cf7aba7f1a64a71fc1361",
+      measurementId: "G-5V1PSXMTPC"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    let currentUser = null;
+    let isRegisterMode = false;
+    let allDocs = [];
+    let filteredDocs = [];
+    let currentFilterType = "ALL";
+    let searchKeyword = "";
+    let currentPage = 1;
+    const PAGE_SIZE = 10;
+    let unsubscribeDocs = null;
+
+    // Pending delete slot for Lucian #470 Undo
+    let pendingDeleteSlot = null;
+
+    const authView = document.getElementById("authView");
+    const appView = document.getElementById("appView");
+    const authCard = document.getElementById("authCard");
+    const authForm = document.getElementById("authForm");
+    const authEmail = document.getElementById("authEmail");
+    const authPass = document.getElementById("authPass");
+    const authError = document.getElementById("authError");
+    const authSubmitBtn = document.getElementById("authSubmitBtn");
+    const authBtnLabel = document.getElementById("authBtnLabel");
+    const authTitle = document.getElementById("authTitle");
+    const authSubtitle = document.getElementById("authSubtitle");
+    const authSwitchText = document.getElementById("authSwitchText");
+    const authSwitchBtn = document.getElementById("authSwitchBtn");
+
+    function copyTextFallback(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(() => {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+        });
+      }
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      return Promise.resolve();
+    }
+
+    function showToast(message, isError = false) {
+      const stack = document.getElementById("toastStack");
+      const el = document.createElement("div");
+      el.className = "toast-item" + (isError ? " err" : "");
+      el.innerHTML = `<span class="toast-dot"></span><span>${escapeHtml(message)}</span>`;
+      stack.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(8px)";
+        el.style.transition = "all 0.25s ease";
+        setTimeout(() => el.remove(), 260);
+      }, 3200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function toggleTheme() {
+      const root = document.documentElement;
+      const isDark = root.getAttribute("data-theme") === "dark" ||
+        (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      root.setAttribute("data-theme", isDark ? "light" : "dark");
+    }
+    document.getElementById("themeToggleAuth").addEventListener("click", toggleTheme);
+    document.getElementById("themeToggleApp").addEventListener("click", toggleTheme);
+
+    // =====================================================================
+    // AUTHENTICATION (Maps 'my' -> 'my@admin.com' seamlessly)
+    // =====================================================================
+    function normalizeAccountToEmail(rawInput) {
+      const clean = rawInput.trim().toLowerCase();
+      if (!clean) return "";
+      if (clean.includes("@")) return clean;
+      return `${clean}@admin.com`;
+    }
+
+    document.getElementById("toggleEye").addEventListener("click", () => {
+      authPass.type = authPass.type === "password" ? "text" : "password";
+    });
+
+    authPass.addEventListener("keyup", (e) => {
+      if (e.getModifierState) {
+        document.getElementById("capsIndicator").classList.toggle("on", e.getModifierState("CapsLock"));
+      }
+    });
+
+    authSwitchBtn.addEventListener("click", () => {
+      isRegisterMode = !isRegisterMode;
+      authError.textContent = "";
+      authTitle.textContent = isRegisterMode ? "Tạo tài khoản mới" : "Đăng nhập hệ thống";
+      authSubtitle.textContent = isRegisterMode ? "Đăng ký tên tài khoản để quản lý kho hồ sơ MST" : "Kho lưu trữ PDF/Word trên Google Drive & tra cứu theo Mã số thuế";
+      authBtnLabel.textContent = isRegisterMode ? "Đăng ký tài khoản" : "Đăng nhập";
+      authSwitchText.textContent = isRegisterMode ? "Đã có tài khoản?" : "Chưa có tài khoản lưu trữ?";
+      authSwitchBtn.textContent = isRegisterMode ? "Đăng nhập" : "Đăng ký ngay";
+    });
+
+    authForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      authError.textContent = "";
+      const rawAccount = authEmail.value.trim();
+      const mappedEmail = normalizeAccountToEmail(rawAccount);
+      const pass = authPass.value;
+
+      if (!mappedEmail || pass.length < 6) {
+        authError.textContent = "Vui lòng nhập tên tài khoản và mật khẩu từ 6 ký tự.";
+        authCard.classList.remove("shake");
+        void authCard.offsetWidth;
+        authCard.classList.add("shake");
+        return;
+      }
+
+      authSubmitBtn.classList.add("busy");
+      authSubmitBtn.disabled = true;
+
+      try {
+        if (isRegisterMode) {
+          await createUserWithEmailAndPassword(auth, mappedEmail, pass);
+          showToast("Đăng ký tài khoản thành công!");
+        } else {
+          await signInWithEmailAndPassword(auth, mappedEmail, pass);
+          showToast(`Chào mừng ${rawAccount} quay trở lại!`);
+        }
+        authSubmitBtn.classList.remove("busy");
+        authSubmitBtn.classList.add("ok");
+      } catch (err) {
+        authSubmitBtn.classList.remove("busy");
+        authSubmitBtn.disabled = false;
+        authCard.classList.remove("shake");
+        void authCard.offsetWidth;
+        authCard.classList.add("shake");
+
+        const code = err.code || "";
+        if (code.includes("invalid-credential") || code.includes("wrong-password") || code.includes("user-not-found")) {
+          authError.textContent = "Sai tên đăng nhập hoặc mật khẩu.";
+        } else if (code.includes("email-already-in-use")) {
+          authError.textContent = "Tài khoản này đã tồn tại.";
+        } else {
+          authError.textContent = "Lỗi xác thực: " + err.message;
+        }
+      }
+    });
+
+    onAuthStateChanged(auth, (user) => {
+      currentUser = user;
+      authSubmitBtn.classList.remove("busy", "ok");
+      authSubmitBtn.disabled = false;
+
+      if (user) {
+        authView.hidden = true;
+        appView.hidden = false;
+        const email = user.email || "my@admin.com";
+        const shortName = email.endsWith("@admin.com") ? email.replace("@admin.com", "") : email.split("@")[0];
+        document.getElementById("userDisplayEmail").textContent = shortName;
+        document.getElementById("shortEmailLabel").textContent = shortName;
+        document.getElementById("avatarInitials").textContent = shortName[0].toUpperCase();
+        subscribeUserDocs(user.uid);
+      } else {
+        appView.hidden = true;
+        authView.hidden = false;
+        if (unsubscribeDocs) unsubscribeDocs();
+        allDocs = [];
+        renderTable();
+      }
+    });
+
+    const accountMenuWrap = document.getElementById("accountMenuWrap");
+    const accountAvatarBtn = document.getElementById("accountAvatarBtn");
+    accountAvatarBtn.addEventListener("click", () => {
+      const open = accountMenuWrap.classList.toggle("is-open");
+      accountAvatarBtn.setAttribute("aria-expanded", String(open));
+    });
+    document.addEventListener("pointerdown", (e) => {
+      if (!accountMenuWrap.contains(e.target)) {
+        accountMenuWrap.classList.remove("is-open");
+        accountAvatarBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    document.getElementById("logoutBtn").addEventListener("click", async () => {
+      accountMenuWrap.classList.remove("is-open");
+      await signOut(auth);
+      showToast("Đã đăng xuất.");
+    });
+
+    // FIRESTORE REALTIME
+    function subscribeUserDocs(uid) {
+      if (unsubscribeDocs) unsubscribeDocs();
+      const q = query(collection(db, "mst_documents"), where("uid", "==", uid));
+      unsubscribeDocs = onSnapshot(q, (snapshot) => {
+        allDocs = snapshot.docs.map((d) => ({ id: d.id, ...d.data() }));
+        allDocs.sort((a, b) => (b.updatedAtMs || 0) - (a.updatedAtMs || 0));
+        applyFilters();
+      }, (err) => {
+        showToast("Lỗi tải dữ liệu Firestore: " + err.message, true);
+      });
+    }
+
+    // =====================================================================
+    // TRA CỨU TÊN CÔNG TY QUA API VIETQR TRUYỀN THỐNG + ĐỒNG BỘ XÓA MST
+    // =====================================================================
+    const inputMst = document.getElementById("inputMst");
+    const inputNote = document.getElementById("inputNote");
+    const lookupMstBtn = document.getElementById("lookupMstBtn");
+
+    async function lookupBusinessByVietQR(mstInputEl, noteInputEl, btnEl) {
+      const rawMst = mstInputEl.value.trim().replace(/\s+/g, "");
+      if (!rawMst) {
+        mstInputEl.focus();
+        showToast("Vui lòng nhập Mã số thuế trước khi tra cứu!", true);
+        return;
+      }
+
+      const prevSvg = btnEl.innerHTML;
+      btnEl.disabled = true;
+      btnEl.classList.add("is-loading");
+      btnEl.innerHTML = `<svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>`;
+
+      try {
+        const response = await fetch(`https://api.vietqr.io/v2/business/${encodeURIComponent(rawMst)}`);
+        if (!response.ok) {
+          throw new Error("Không thể kết nối máy chủ VietQR.");
+        }
+        const json = await response.json();
+
+        if (json && json.code === "00" && json.data && json.data.name) {
+          noteInputEl.value = json.data.name.trim();
+          showToast(`Đã tìm thấy: ${json.data.name.trim()}`);
+        } else {
+          showToast(json.desc || `Không tìm thấy thông tin doanh nghiệp cho MST ${rawMst}.`, true);
+        }
+      } catch (err) {
+        showToast("Lỗi tra cứu VietQR: " + err.message, true);
+      } finally {
+        btnEl.disabled = false;
+        btnEl.classList.remove("is-loading");
+        btnEl.innerHTML = prevSvg;
+      }
+    }
+
+    // Bấm icon kính lúp ở khung Upload
+    lookupMstBtn.addEventListener("click", () => {
+      lookupBusinessByVietQR(inputMst, inputNote, lookupMstBtn);
+    });
+
+    // Hỗ trợ nhấn Enter trong ô MST để tra cứu nhanh
+    inputMst.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        lookupBusinessByVietQR(inputMst, inputNote, lookupMstBtn);
+      }
+    });
+
+    // Khi xóa trống MST thì tự động xóa ô tên công ty theo
+    inputMst.addEventListener("input", () => {
+      if (inputMst.value.trim() === "") {
+        inputNote.value = "";
+      }
+    });
+
+    // =====================================================================
+    // LUCIAN #432 UPLOAD ANIMATION + GOOGLE DRIVE INTEGRATION
+    // =====================================================================
+    const u432Root = document.getElementById("u432Root");
+    const dropZoneBtn = document.getElementById("dropZoneBtn");
+    const filePicker = document.getElementById("filePicker");
+    const u432RingPg = document.getElementById("u432RingPg");
+    const u432DocTag = document.getElementById("u432DocTag");
+    const u432DocText = document.getElementById("u432DocText");
+    const u432FileName = document.getElementById("u432FileName");
+
+    let isUploading = false;
+    const EXT_COLORS = { pdf: "#D93A55", doc: "#2B63D9", docx: "#2B63D9" };
+
+    function validateFile(file) {
+      const ext = (file.name.split(".").pop() || "").toLowerCase();
+      if (!["pdf", "doc", "docx"].includes(ext)) {
+        showToast(`Bỏ qua "${file.name}": Chỉ hỗ trợ PDF hoặc Word (.doc, .docx).`, true);
+        return false;
+      }
+      if (file.size > 25 * 1024 * 1024) {
+        showToast(`Bỏ qua "${file.name}": Dung lượng vượt quá 25 MB.`, true);
+        return false;
+      }
+      return true;
+    }
+
+    function formatBytes(bytes) {
+      return bytes > 1048576
+        ? (bytes / 1048576).toFixed(1) + " MB"
+        : Math.max(1, Math.round(bytes / 1024)) + " KB";
+    }
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result.split(",")[1]);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function sendToGoogleDrive(file, mst) {
+      const base64 = await fileToBase64(file);
+      const prefixedName = `${mst}_${file.name}`;
+
+      const res = await fetch(GAS_WEB_APP_URL, {
+        method: "POST",
+        redirect: "follow",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          action: "upload",
+          fileName: prefixedName,
+          mimeType: file.type || "application/octet-stream",
+          base64: base64
+        })
+      });
+
+      const text = await res.text();
+      let data;
+      try {
+        data = JSON.parse(text);
+      } catch (e) {
+        throw new Error("Google Script không trả về JSON hợp lệ.");
+      }
+
+      if (!data.success) {
+        throw new Error(data.error || "Không thể lưu file lên Google Drive.");
+      }
+      return data;
+    }
+
+    async function deleteFromGoogleDrive(driveFileId) {
+      if (!driveFileId) return;
+      await fetch(GAS_WEB_APP_URL, {
+        method: "POST",
+        redirect: "follow",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action: "delete", fileId: driveFileId })
+      }).catch(() => {});
+    }
+
+    function setRingProgress(fraction) {
+      const clamped = Math.max(0, Math.min(1, fraction));
+      u432RingPg.style.strokeDashoffset = (289 * (1 - clamped)).toFixed(1);
+    }
+
+    async function handleFileUpload(file) {
+      if (!currentUser || isUploading || !file) return;
+      const mst = inputMst.value.trim().replace(/\s+/g, "");
+      if (!mst) {
+        inputMst.focus();
+        showToast("Vui lòng nhập Mã số thuế (MST) trước khi chọn file!", true);
+        return;
+      }
+      if (!validateFile(file)) return;
+
+      isUploading = true;
+      const note = inputNote.value.trim();
+      const ext = (file.name.split(".").pop() || "file").toLowerCase();
+      const fileType = ext === "pdf" ? "PDF" : "WORD";
+
+      // Reset & start Lucian #432 animation
+      u432DocTag.style.setProperty("--c", EXT_COLORS[ext] || "#6A57F2");
+      u432DocText.textContent = ext.slice(0, 4).toUpperCase();
+      u432Root.classList.remove("is-done", "is-out", "is-err", "is-drag");
+      u432Root.classList.add("is-up");
+      setRingProgress(0);
+      u432FileName.innerHTML = `${escapeHtml(file.name)} <small>· 0%</small>`;
+
+      let currentProg = 0.08;
+      const progTimer = setInterval(() => {
+        if (currentProg < 0.88) {
+          currentProg += 0.07;
+          setRingProgress(currentProg);
+          const sm = u432FileName.querySelector("small");
+          if (sm) sm.textContent = `· ${Math.round(currentProg * 100)}%`;
+        }
+      }, 240);
+
+      try {
+        const driveRes = await sendToGoogleDrive(file, mst);
+
+        await addDoc(collection(db, "mst_documents"), {
+          uid: currentUser.uid,
+          mst: mst,
+          note: note,
+          fileName: file.name,
+          fileExt: ext.toUpperCase(),
+          fileType: fileType,
+          fileSize: file.size,
+          driveFileId: driveRes.fileId,
+          downloadURL: driveRes.downloadURL,
+          previewURL: driveRes.previewURL || driveRes.downloadURL,
+          createdAt: serverTimestamp(),
+          updatedAtMs: Date.now()
+        });
+
+        clearInterval(progTimer);
+        setRingProgress(1);
+        u432Root.classList.add("is-done");
+        u432FileName.innerHTML = `${escapeHtml(file.name)} <small>· ${formatBytes(file.size)}</small>`;
+
+        // Tự động xóa MST và tên công ty ngay sau khi upload thành công
+        inputMst.value = "";
+        inputNote.value = "";
+
+        await copyTextFallback(driveRes.downloadURL);
+        showToast(`Đã lên Drive & copy link tải cho MST ${mst}!`);
+
+        // Thu gọn hiệu ứng sau 1.4s để trả lại khung Dropzone sạch sẽ
+        setTimeout(() => {
+          u432Root.classList.add("is-out");
+          setTimeout(() => {
+            u432Root.classList.remove("is-up", "is-done", "is-out", "is-err");
+            isUploading = false;
+          }, 350);
+        }, 1400);
+
+      } catch (err) {
+        clearInterval(progTimer);
+        u432Root.classList.add("is-err");
+        u432FileName.innerHTML = `${escapeHtml(file.name)} <small>· Lỗi tải lên</small>`;
+        showToast("Lỗi upload: " + err.message, true);
+
+        setTimeout(() => {
+          u432Root.classList.add("is-out");
+          setTimeout(() => {
+            u432Root.classList.remove("is-up", "is-done", "is-out", "is-err");
+            isUploading = false;
+          }, 350);
+        }, 1800);
+      }
+    }
+
+    dropZoneBtn.addEventListener("click", (e) => {
+      if (!isUploading && e.target !== filePicker) filePicker.click();
+    });
+    dropZoneBtn.addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && !isUploading) {
+        e.preventDefault();
+        filePicker.click();
+      }
+    });
+    filePicker.addEventListener("change", () => {
+      if (filePicker.files.length) handleFileUpload(filePicker.files[0]);
+      filePicker.value = "";
+    });
+
+    let dragDepth = 0;
+    dropZoneBtn.addEventListener("dragenter", (e) => {
+      e.preventDefault();
+      dragDepth++;
+      if (!isUploading) u432Root.classList.add("is-drag");
+    });
+    dropZoneBtn.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      if (e.dataTransfer) e.dataTransfer.dropEffect = "copy";
+    });
+    dropZoneBtn.addEventListener("dragleave", () => {
+      dragDepth = Math.max(0, dragDepth - 1);
+      if (!dragDepth) u432Root.classList.remove("is-drag");
+    });
+    dropZoneBtn.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dragDepth = 0;
+      u432Root.classList.remove("is-drag");
+      if (e.dataTransfer && e.dataTransfer.files.length) {
+        handleFileUpload(e.dataTransfer.files[0]);
+      }
+    });
+
+    // =====================================================================
+    // SEARCH, FILTER & RENDER TABLE
+    // =====================================================================
+    const searchInput = document.getElementById("searchInput");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+
+    searchInput.addEventListener("input", () => {
+      searchKeyword = searchInput.value.trim().toLowerCase();
+      clearSearchBtn.hidden = !searchKeyword;
+      currentPage = 1;
+      applyFilters();
+    });
+
+    clearSearchBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      searchKeyword = "";
+      clearSearchBtn.hidden = true;
+      currentPage = 1;
+      applyFilters();
+    });
+
+    document.getElementById("typeFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".seg-btn");
+      if (!btn) return;
+      document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentFilterType = btn.dataset.type;
+      currentPage = 1;
+      applyFilters();
+    });
+
+    function applyFilters() {
+      const pendingId = pendingDeleteSlot ? pendingDeleteSlot.item.id : null;
+      filteredDocs = allDocs.filter((item) => {
+        if (item.id === pendingId) return false;
+        const matchType = currentFilterType === "ALL" || item.fileType === currentFilterType;
+        if (!matchType) return false;
+        if (!searchKeyword) return true;
+        const haystack = `${item.mst} ${item.fileName} ${item.note || ""}`.toLowerCase();
+        return haystack.includes(searchKeyword);
+      });
+      renderTable();
+    }
+
+    function formatDate(ms) {
+      if (!ms) return "—";
+      const d = new Date(ms);
+      return d.toLocaleDateString("vi-VN", { day: "2-digit", month: "2-digit", year: "numeric" });
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById("docTableBody");
+      const emptyState = document.getElementById("emptyState");
+      const tableEl = document.getElementById("docTable");
+      const totalBadge = document.getElementById("totalDocsBadge");
+      const pageInfo = document.getElementById("pageInfo");
+      const prevBtn = document.getElementById("prevPageBtn");
+      const nextBtn = document.getElementById("nextPageBtn");
+
+      const activeCount = allDocs.filter((d) => !pendingDeleteSlot || d.id !== pendingDeleteSlot.item.id).length;
+      totalBadge.textContent = `${activeCount} hồ sơ`;
+
+      if (filteredDocs.length === 0) {
+        tableEl.hidden = true;
+        emptyState.hidden = false;
+        document.getElementById("emptyStateText").textContent = searchKeyword
+          ? `Không tìm thấy hồ sơ nào khớp với "${searchKeyword}".`
+          : "Chưa có hồ sơ nào. Hãy nhập MST và kéo thả file ở khung bên trái.";
+        pageInfo.textContent = "Hiển thị 0 kết quả";
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        return;
+      }
+
+      tableEl.hidden = false;
+      emptyState.hidden = true;
+
+      const totalPages = Math.ceil(filteredDocs.length / PAGE_SIZE);
+      if (currentPage > totalPages) currentPage = totalPages;
+      const startIdx = (currentPage - 1) * PAGE_SIZE;
+      const pageItems = filteredDocs.slice(startIdx, startIdx + PAGE_SIZE);
+
+      tbody.innerHTML = pageItems.map((item) => {
+        const isPdf = item.fileType === "PDF";
+        const badgeColor = isPdf ? "#D93A55" : "#2B63D9";
+        return `
+          <tr data-row-id="${item.id}">
+            <td>
+              <button type="button" class="mst-tag" data-copy-mst="${escapeHtml(item.mst)}" title="Bấm để copy MST">
+                ${escapeHtml(item.mst)}
+              </button>
+            </td>
+            <td>
+              <div class="doc-cell">
+                <i class="u470-ic" style="--u470-c:${badgeColor}" aria-hidden="true">${escapeHtml(item.fileExt || "FILE")}</i>
+                <div class="doc-meta">
+                  <a href="${escapeHtml(item.previewURL || item.downloadURL)}" target="_blank" rel="noopener" class="doc-link" title="Mở xem trên Google Drive">
+                    ${escapeHtml(item.fileName)}
+                  </a>
+                  <span class="doc-sub">${escapeHtml(item.note || "Không có ghi chú")} · ${formatBytes(item.fileSize || 0)}</span>
+                </div>
+              </div>
+            </td>
+            <td style="color:var(--ux-ink-2);font-size:12.5px;">${formatDate(item.updatedAtMs)}</td>
+            <td>
+              <div class="row-actions">
+                <button type="button" class="act-btn copy-primary" data-copy-link="${escapeHtml(item.downloadURL)}" title="Copy link tải trực tiếp gửi cho khách">
+                  <svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy Link</span>
+                </button>
+                <button type="button" class="act-btn" data-edit-id="${item.id}" title="Chỉnh sửa MST hoặc thay file mới">
+                  <svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                </button>
+                <button type="button" class="u470-del" data-del-id="${item.id}" aria-label="Xóa ${escapeHtml(item.fileName)}" title="Xóa nhanh (có thể hoàn tác trong 5 giây)">
+                  <svg viewBox="0 0 18 18" aria-hidden="true">
+                    <path class="lid" d="M2.5 4.5h13M7 4.5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.5"/>
+                    <path d="M4 6.5l.8 8.2a1.5 1.5 0 0 0 1.5 1.3h5.4a1.5 1.5 0 0 0 1.5-1.3L14 6.5M7.5 9v4M10.5 9v4"/>
+                  </svg>
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      pageInfo.textContent = `Trang ${currentPage}/${totalPages} (Tổng ${filteredDocs.length} hồ sơ)`;
+      prevBtn.disabled = currentPage <= 1;
+      nextBtn.disabled = currentPage >= totalPages;
+    }
+
+    document.getElementById("prevPageBtn").addEventListener("click", () => {
+      if (currentPage > 1) { currentPage--; renderTable(); }
+    });
+    document.getElementById("nextPageBtn").addEventListener("click", () => {
+      const totalPages = Math.ceil(filteredDocs.length / PAGE_SIZE);
+      if (currentPage < totalPages) { currentPage++; renderTable(); }
+    });
+
+    document.getElementById("docTableBody").addEventListener("click", async (e) => {
+      const copyLinkBtn = e.target.closest("[data-copy-link]");
+      if (copyLinkBtn) {
+        await copyTextFallback(copyLinkBtn.dataset.copyLink);
+        showToast("Đã copy link tải trực tiếp từ Google Drive!");
+        return;
+      }
+
+      const copyMstBtn = e.target.closest("[data-copy-mst]");
+      if (copyMstBtn) {
+        await copyTextFallback(copyMstBtn.dataset.copyMst);
+        showToast(`Đã copy MST: ${copyMstBtn.dataset.copyMst}`);
+        return;
+      }
+
+      const editBtn = e.target.closest("[data-edit-id]");
+      if (editBtn) {
+        openEditModal(editBtn.dataset.editId);
+        return;
+      }
+
+      const delBtn = e.target.closest("[data-del-id]");
+      if (delBtn) {
+        triggerQuickDelete(delBtn.dataset.delId, delBtn.closest("tr"));
+      }
+    });
+
+    // =====================================================================
+    // LUCIAN #470 QUICK DELETE + 5-SECOND UNDO PILL (NO CONFIRM DIALOG)
+    // =====================================================================
+    const u470UndoBtn = document.getElementById("u470UndoBtn");
+    const u470UndoRing = document.getElementById("u470UndoRing");
+    const u470UndoNum = document.getElementById("u470UndoNum");
+    const u470UndoLabel = document.getElementById("u470UndoLabel");
+    const UNDO_LIFE = 5000;
+    const RING_C = 2 * Math.PI * 10;
+    let undoRaf = 0;
+    let undoLastTime = 0;
+    let undoPaused = false;
+
+    function setUndoPillVisible(on) {
+      u470UndoBtn.classList.toggle("is-on", on);
+      u470UndoBtn.tabIndex = on ? 0 : -1;
+      if (on) u470UndoBtn.removeAttribute("aria-hidden");
+      else u470UndoBtn.setAttribute("aria-hidden", "true");
+    }
+
+    async function commitPendingDelete() {
+      if (!pendingDeleteSlot) return;
+      const target = pendingDeleteSlot.item;
+      pendingDeleteSlot = null;
+      cancelAnimationFrame(undoRaf);
+      undoRaf = 0;
+      setUndoPillVisible(false);
+
+      try {
+        if (target.driveFileId) {
+          await deleteFromGoogleDrive(target.driveFileId);
+        }
+        await deleteDoc(doc(db, "mst_documents", target.id));
+      } catch (err) {
+        showToast("Lỗi khi xóa trên máy chủ: " + err.message, true);
+        applyFilters();
+      }
+    }
+
+    function tickUndo(now) {
+      undoRaf = 0;
+      if (!pendingDeleteSlot) return;
+      if (!undoPaused) {
+        pendingDeleteSlot.left -= Math.min(100, now - undoLastTime);
+      }
+      undoLastTime = now;
+      const f = Math.max(0, pendingDeleteSlot.left / UNDO_LIFE);
+      u470UndoRing.style.strokeDasharray = `${(RING_C * f).toFixed(2)} ${RING_C.toFixed(2)}`;
+      u470UndoNum.textContent = String(Math.max(1, Math.ceil(pendingDeleteSlot.left / 1000)));
+
+      if (pendingDeleteSlot.left <= 0) {
+        commitPendingDelete();
+        return;
+      }
+      undoRaf = requestAnimationFrame(tickUndo);
+    }
+
+    function triggerQuickDelete(id, trEl) {
+      const item = allDocs.find((d) => d.id === id);
+      if (!item) return;
+
+      if (pendingDeleteSlot) {
+        commitPendingDelete();
+      }
+
+      if (trEl) {
+        trEl.classList.add("u470-gone");
+      }
+
+      pendingDeleteSlot = {
+        item: item,
+        left: UNDO_LIFE
+      };
+      undoPaused = false;
+      undoLastTime = performance.now();
+      u470UndoRing.style.strokeDasharray = `${RING_C.toFixed(2)} ${RING_C.toFixed(2)}`;
+      u470UndoNum.textContent = "5";
+      u470UndoLabel.textContent = `Hoàn tác xóa "${item.fileName.slice(0, 22)}${item.fileName.length > 22 ? "..." : ""}"`;
+
+      setTimeout(() => {
+        applyFilters();
+      }, 240);
+
+      setUndoPillVisible(true);
+      undoRaf = requestAnimationFrame(tickUndo);
+    }
+
+    u470UndoBtn.addEventListener("click", () => {
+      if (!pendingDeleteSlot) return;
+      const restoredId = pendingDeleteSlot.item.id;
+      const restoredName = pendingDeleteSlot.item.fileName;
+      pendingDeleteSlot = null;
+      cancelAnimationFrame(undoRaf);
+      undoRaf = 0;
+      setUndoPillVisible(false);
+      applyFilters();
+
+      const restoredRow = document.querySelector(`tr[data-row-id="${restoredId}"]`);
+      if (restoredRow) {
+        restoredRow.classList.add("u470-back");
+        setTimeout(() => restoredRow.classList.remove("u470-back"), 600);
+      }
+      showToast(`Đã khôi phục "${restoredName}"`);
+    });
+
+    u470UndoBtn.addEventListener("pointerenter", () => { undoPaused = true; });
+    u470UndoBtn.addEventListener("pointerleave", () => { undoPaused = false; });
+    u470UndoBtn.addEventListener("focus", () => { undoPaused = true; });
+    u470UndoBtn.addEventListener("blur", () => { undoPaused = false; });
+
+    // =====================================================================
+    // EDIT / REPLACE MODAL
+    // =====================================================================
+    const editModal = document.getElementById("editModal");
+    const editDocId = document.getElementById("editDocId");
+    const editMst = document.getElementById("editMst");
+    const editNote = document.getElementById("editNote");
+    const editLookupMstBtn = document.getElementById("editLookupMstBtn");
+    const editReplaceFile = document.getElementById("editReplaceFile");
+    const saveEditBtn = document.getElementById("saveEditBtn");
+
+    editLookupMstBtn.addEventListener("click", () => {
+      lookupBusinessByVietQR(editMst, editNote, editLookupMstBtn);
+    });
+
+    editMst.addEventListener("input", () => {
+      if (editMst.value.trim() === "") {
+        editNote.value = "";
+      }
+    });
+
+    function openEditModal(id) {
+      const item = allDocs.find((d) => d.id === id);
+      if (!item) return;
+      editDocId.value = item.id;
+      editMst.value = item.mst;
+      editNote.value = item.note || "";
+      editReplaceFile.value = "";
+      document.getElementById("currentFileLabel").textContent = `Tệp hiện tại: ${item.fileName}`;
+      editModal.hidden = false;
+    }
+
+    function closeEditModal() { editModal.hidden = true; }
+    document.getElementById("closeEditModalBtn").addEventListener("click", closeEditModal);
+    document.getElementById("cancelEditBtn").addEventListener("click", closeEditModal);
+
+    saveEditBtn.addEventListener("click", async () => {
+      const id = editDocId.value;
+      const item = allDocs.find((d) => d.id === id);
+      if (!item) return;
+
+      const newMst = editMst.value.trim().replace(/\s+/g, "");
+      if (!newMst) {
+        showToast("Mã số thuế không được để trống!", true);
+        return;
+      }
+      const newNote = editNote.value.trim();
+      const newFile = editReplaceFile.files[0];
+
+      saveEditBtn.disabled = true;
+      saveEditBtn.textContent = "Đang lưu...";
+
+      try {
+        const updates = {
+          mst: newMst,
+          note: newNote,
+          updatedAtMs: Date.now()
+        };
+
+        if (newFile) {
+          if (!validateFile(newFile)) {
+            saveEditBtn.disabled = false;
+            saveEditBtn.textContent = "Lưu thay đổi";
+            return;
+          }
+
+          const ext = (newFile.name.split(".").pop() || "").toLowerCase();
+          const driveRes = await sendToGoogleDrive(newFile, newMst);
+
+          if (item.driveFileId) {
+            await deleteFromGoogleDrive(item.driveFileId);
+          }
+
+          updates.fileName = newFile.name;
+          updates.fileExt = ext.toUpperCase();
+          updates.fileType = ext === "pdf" ? "PDF" : "WORD";
+          updates.fileSize = newFile.size;
+          updates.driveFileId = driveRes.fileId;
+          updates.downloadURL = driveRes.downloadURL;
+          updates.previewURL = driveRes.previewURL || driveRes.downloadURL;
+        }
+
+        await updateDoc(doc(db, "mst_documents", id), updates);
+        closeEditModal();
+        showToast(newFile ? "Đã thay thế tệp mới trên Drive & cập nhật link!" : "Đã cập nhật thông tin MST!");
+      } catch (err) {
+        showToast("Lỗi cập nhật: " + err.message, true);
+      } finally {
+        saveEditBtn.disabled = false;
+        saveEditBtn.textContent = "Lưu thay đổi";
+      }
+    });
+
+    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+      accountMenuWrap.classList.remove("is-open");
+      if (allDocs.length === 0) {
+        showToast("Không có dữ liệu để xuất.", true);
+        return;
+      }
+      const headers = ["MST", "TenFile", "LoaiFile", "TenCongTy_GhiChu", "LinkTaiDrive"];
+      const rows = allDocs.map((d) => [
+        `"${d.mst}"`,
+        `"${(d.fileName || "").replace(/"/g, '""')}"`,
+        `"${d.fileType}"`,
+        `"${(d.note || "").replace(/"/g, '""')}"`,
+        `"${d.downloadURL}"`
+      ]);
+      const csv = "\uFEFF" + [headers.join(","), ...rows.map((r) => r.join(","))].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `UPLOAD_DK01_MST_${new Date().toISOString().slice(0, 10)}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("Đã xuất file CSV!");
+    });
+  </script>
+</body>
+</html>
